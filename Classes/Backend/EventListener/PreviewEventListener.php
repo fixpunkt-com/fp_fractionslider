@@ -93,7 +93,11 @@ final class PreviewEventListener
             $this->tableData = [];
             $pi = substr((string) $event->getRecordType(), strpos((string) $event->getRecordType(), '_')+1);
             $header = '<strong>' . htmlspecialchars((string) $this->getLanguageService()->sL(self::LLPATH . 'tx_fp_fractionslider_domain_model_' . $pi)) . '</strong>';
-            $record = $event->getRecord()->getRawRecord()->toArray();
+            if (is_object($event->getRecord())) {
+                $record = $event->getRecord()->getRawRecord()->toArray();
+            } else {
+                $record = $event->getRecord();
+            }
             if (isset($record['pi_flexform'])) {
                 $this->flexformData = GeneralUtility::xml2array($record['pi_flexform']);
                 $this->getStartingPoint($record['pages']);
