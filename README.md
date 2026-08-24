@@ -1,4 +1,4 @@
-# fp_fractionslider v.3.0.0
+# fp_fractionslider v.3.0.1
 
 Professional Slider-PlugIn for TYPO3
 
@@ -29,6 +29,6 @@ v. 2.2:
 v. 2.2.3
 - New home url: https://github.com/fixpunkt-com/fp_fractionslider
 
-v. 3.0.0
+v. 3.0.0/1
 - Switch to CType.
 - First version for TYPO3 14.
