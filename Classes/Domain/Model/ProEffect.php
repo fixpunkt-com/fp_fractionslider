@@ -142,7 +142,7 @@ class ProEffect extends AbstractEntity
      * @param string $datawidth
      * @return void
      */
-    public function setDatawidth($datawidth)
+    public function setDatawidth($datawidth): void
     {
         $this->datawidth = $datawidth;
     }
@@ -163,7 +163,7 @@ class ProEffect extends AbstractEntity
      * @param string $dataheight
      * @return void
      */
-    public function setDataheight($dataheight)
+    public function setDataheight($dataheight): void
     {
         $this->dataheight = $dataheight;
     }
@@ -184,7 +184,7 @@ class ProEffect extends AbstractEntity
      * @param string $datadepth
      * @return void
      */
-    public function setDatadepth($datadepth)
+    public function setDatadepth($datadepth): void
     {
         $this->datadepth = $datadepth;
     }
@@ -228,7 +228,7 @@ class ProEffect extends AbstractEntity
      * @param int $dataposition
      * @return void
      */
-    public function setDataposition($dataposition)
+    public function setDataposition($dataposition): void
     {
         $this->dataposition = $dataposition;
     }
@@ -249,7 +249,7 @@ class ProEffect extends AbstractEntity
      * @param string $datahorizontal
      * @return void
      */
-    public function setDatahorizontal($datahorizontal)
+    public function setDatahorizontal($datahorizontal): void
     {
         $this->datahorizontal = $datahorizontal;
     }
@@ -270,7 +270,7 @@ class ProEffect extends AbstractEntity
      * @param string $datavertical
      * @return void
      */
-    public function setDatavertical($datavertical)
+    public function setDatavertical($datavertical): void
     {
         $this->datavertical = $datavertical;
     }
@@ -309,7 +309,7 @@ class ProEffect extends AbstractEntity
      * @param int $datashowtransition
      * @return void
      */
-    public function setDatashowtransition($datashowtransition)
+    public function setDatashowtransition($datashowtransition): void
     {
         $this->datashowtransition = $datashowtransition;
     }
@@ -330,7 +330,7 @@ class ProEffect extends AbstractEntity
      * @param string $datashowoffset
      * @return void
      */
-    public function setDatashowoffset($datashowoffset)
+    public function setDatashowoffset($datashowoffset): void
     {
         $this->datashowoffset = $datashowoffset;
     }
@@ -351,7 +351,7 @@ class ProEffect extends AbstractEntity
      * @param string $datashowduration
      * @return void
      */
-    public function setDatashowduration($datashowduration)
+    public function setDatashowduration($datashowduration): void
     {
         $this->datashowduration = $datashowduration;
     }
@@ -372,7 +372,7 @@ class ProEffect extends AbstractEntity
      * @param string $datashowdelay
      * @return void
      */
-    public function setDatashowdelay($datashowdelay)
+    public function setDatashowdelay($datashowdelay): void
     {
         $this->datashowdelay = $datashowdelay;
     }
@@ -411,7 +411,7 @@ class ProEffect extends AbstractEntity
      * @param int $datahidetransition
      * @return void
      */
-    public function setDatahidetransition($datahidetransition)
+    public function setDatahidetransition($datahidetransition): void
     {
         $this->datahidetransition = $datahidetransition;
     }
@@ -432,7 +432,7 @@ class ProEffect extends AbstractEntity
      * @param string $datahideoffset
      * @return void
      */
-    public function setDatahideoffset($datahideoffset)
+    public function setDatahideoffset($datahideoffset): void
     {
         $this->datahideoffset = $datahideoffset;
     }
@@ -453,7 +453,7 @@ class ProEffect extends AbstractEntity
      * @param string $datahideduration
      * @return void
      */
-    public function setDatahideduration($datahideduration)
+    public function setDatahideduration($datahideduration): void
     {
         $this->datahideduration = $datahideduration;
     }
@@ -474,7 +474,7 @@ class ProEffect extends AbstractEntity
      * @param string $datahidedelay
      * @return void
      */
-    public function setDatahidedelay($datahidedelay)
+    public function setDatahidedelay($datahidedelay): void
     {
         $this->datahidedelay = $datahidedelay;
     }
@@ -495,7 +495,7 @@ class ProEffect extends AbstractEntity
      * @param string $datastayduration
      * @return void
      */
-    public function setDatastayduration($datastayduration)
+    public function setDatastayduration($datastayduration): void
     {
         $this->datastayduration = $datastayduration;
     }

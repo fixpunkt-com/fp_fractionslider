@@ -1,6 +1,8 @@
-# fp_fractionslider v.2.2.3
+# fp_fractionslider v.3.0.0
 
 Professional Slider-PlugIn for TYPO3
+
+Note: this is an old extension. It´ s not recommended for new websites.
 
 Can be used with the "jQuery-FractionSlider", the "Professional jQuery Content Slider Plugin - Slider Pro" or the "Slider revolution".
 Note: this extension does not include the JavaScript plugins. You must download them separately.
@@ -26,3 +28,7 @@ v. 2.2:
 
 v. 2.2.3
 - New home url: https://github.com/fixpunkt-com/fp_fractionslider
+
+v. 3.0.0
+- Switch to CType.
+- First version for TYPO3 14.

@@ -27,7 +27,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDataxReturnsInitialValueForString()
+    public function getDataxReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -39,7 +39,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDataxForStringSetsDatax()
+    public function setDataxForStringSetsDatax(): void
     {
         $this->subject->setDatax('Conceived at T3CON10');
 
@@ -54,7 +54,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatayReturnsInitialValueForString()
+    public function getDatayReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -66,7 +66,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatayForStringSetsDatay()
+    public function setDatayForStringSetsDatay(): void
     {
         $this->subject->setDatay('Conceived at T3CON10');
 
@@ -81,7 +81,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatastartReturnsInitialValueForString()
+    public function getDatastartReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -93,7 +93,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatastartForStringSetsDatastart()
+    public function setDatastartForStringSetsDatastart(): void
     {
         $this->subject->setDatastart('Conceived at T3CON10');
 
@@ -122,7 +122,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatawidthReturnsInitialValueForString()
+    public function getDatawidthReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -134,7 +134,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatawidthForStringSetsDatawidth()
+    public function setDatawidthForStringSetsDatawidth(): void
     {
         $this->subject->setDatawidth('Conceived at T3CON10');
 
@@ -149,7 +149,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDataheightReturnsInitialValueForString()
+    public function getDataheightReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -161,7 +161,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDataheightForStringSetsDataheight()
+    public function setDataheightForStringSetsDataheight(): void
     {
         $this->subject->setDataheight('Conceived at T3CON10');
 
@@ -176,7 +176,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatahoffsetReturnsInitialValueForString()
+    public function getDatahoffsetReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -188,7 +188,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatahoffsetForStringSetsDatahoffset()
+    public function setDatahoffsetForStringSetsDatahoffset(): void
     {
         $this->subject->setDatahoffset('Conceived at T3CON10');
 
@@ -203,7 +203,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatavoffsetReturnsInitialValueForString()
+    public function getDatavoffsetReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -215,7 +215,7 @@ class RevEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatavoffsetForStringSetsDatavoffset()
+    public function setDatavoffsetForStringSetsDatavoffset(): void
     {
         $this->subject->setDatavoffset('Conceived at T3CON10');
 

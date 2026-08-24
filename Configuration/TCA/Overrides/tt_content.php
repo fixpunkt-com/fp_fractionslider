@@ -2,17 +2,22 @@
 // Einbindung Flexform + Plugin
 foreach (['fractionslider', 'sliderpro', 'sliderrevolution', 'list', 'show'] as $plugin) {
     $pluginSignature = 'fpfractionslider_' . $plugin;
-    $GLOBALS['TCA']['tt_content']['types']['list']['subtypes_addlist'][$pluginSignature] = 'pi_flexform';
-    \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addPiFlexFormValue(
-        $pluginSignature,
-        'FILE:EXT:fp_fractionslider/Configuration/FlexForms/flexform_' . $plugin . '.xml'
-    );
-
     \TYPO3\CMS\Extbase\Utility\ExtensionUtility::registerPlugin(
         'FpFractionslider',
         ucfirst($plugin),
         'LLL:EXT:fp_fractionslider/Resources/Private/Language/locallang_be.xlf:tx_fp_fractionslider_domain_model_' . $plugin,
         'ext-fpfractionslider-wizard-icon',
-        'Fractionslider'
+        'plugins',
+        'LLL:EXT:fp_fractionslider/Resources/Private/Language/locallang_be.xlf:tx_fp_fractionslider_domain_model.description'
+    );
+    \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes(
+        'tt_content',
+        '--div--;Configuration,pi_flexform,',
+        $pluginSignature,
+        'after:subheader');
+    \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addPiFlexFormValue(
+        '*',
+        'FILE:EXT:fp_fractionslider/Configuration/FlexForms/flexform_' . $plugin . '.xml',
+        $pluginSignature
     );
 }

@@ -2,21 +2,17 @@
 namespace Fixpunkt\FpFractionslider\ViewHelpers;
 
 use TYPO3Fluid\Fluid\Core\Rendering\RenderingContextInterface;
-use TYPO3Fluid\Fluid\Core\ViewHelper\Traits\CompileWithRenderStatic;
 use TYPO3Fluid\Fluid\Core\ViewHelper\AbstractViewHelper;
 
 /**
  * ViewHelper zur Rückgabe eines geparsten tt_content Elementes
- * Alles deprecated, aber es läuft...
  */
 
 class ContentViewHelper extends AbstractViewHelper
 {
-    use CompileWithRenderStatic;
+    protected $escapeOutput = false;
 
-	protected $escapeOutput = false;
-
-    public function initializeArguments()
+    public function initializeArguments(): void
 	{
 		$this->registerArgument('uid', 'integer', 'UID des Content Element', true);
 	}
@@ -29,17 +25,19 @@ class ContentViewHelper extends AbstractViewHelper
      * @param RenderingContextInterface $renderingContext
 	 * @return   string        Geparstes Content Element
 	 */
-	public static function renderStatic(
-		array $arguments,
-		\Closure $renderChildrenClosure,
-		RenderingContextInterface $renderingContext
-		) {
-		$uid = $arguments['uid'];
-		$conf = [
+	public function render(): string
+    {
+        $uid = $this->arguments['uid'];
+        $conf = [
           'tables' => 'tt_content',
           'source' => intval($uid),
           'dontCheckPid' => 1,
         ];
-		return $GLOBALS['TSFE']->cObj->cObjGetSingle('RECORDS',$conf);
-	}
+        if (isset($GLOBALS['TSFE'])) {
+            return $GLOBALS['TSFE']->cObj->cObjGetSingle('RECORDS', $conf);
+        } else {
+            $cObj = \TYPO3\CMS\Core\Utility\GeneralUtility::makeInstance(\TYPO3\CMS\Frontend\ContentObject\ContentObjectRenderer::class);
+            return $cObj->cObjGetSingle('RECORDS', $conf);
+        }
+    }
 }

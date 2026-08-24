@@ -33,7 +33,7 @@ class FracEffectControllerTest extends UnitTestCase
     /**
      * @test
      */
-    public function listActionFetchesAllFracEffectsFromRepositoryAndAssignsThemToView()
+    public function listActionFetchesAllFracEffectsFromRepositoryAndAssignsThemToView(): void
     {
 
         $allFracEffects = $this->getMockBuilder(ObjectStorage::class)

@@ -51,4 +51,8 @@ Version     Changes
 2.2.1/2     Small bugfixes. Documentation.
 
 2.2.3       New home url: https://github.com/fixpunkt-com/fp_fractionslider
+
+3.0.0       Switch to CType.
+
+            First version for TYPO3 14.
 ==========  =======================================================================================

@@ -29,7 +29,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getTitleReturnsInitialValueForString()
+    public function getTitleReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -41,7 +41,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setTitleForStringSetsTitle()
+    public function setTitleForStringSetsTitle(): void
     {
         $this->subject->setTitle('Conceived at T3CON10');
 
@@ -56,7 +56,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getSubtitleReturnsInitialValueForString()
+    public function getSubtitleReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -68,7 +68,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setSubtitleForStringSetsSubtitle()
+    public function setSubtitleForStringSetsSubtitle(): void
     {
         $this->subject->setSubtitle('Conceived at T3CON10');
 
@@ -83,7 +83,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getLinktitleReturnsInitialValueForString()
+    public function getLinktitleReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -95,7 +95,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setLinktitleForStringSetsLinktitle()
+    public function setLinktitleForStringSetsLinktitle(): void
     {
         $this->subject->setLinktitle('Conceived at T3CON10');
 
@@ -110,7 +110,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getLinkReturnsInitialValueForString()
+    public function getLinkReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -122,7 +122,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setLinkForStringSetsLink()
+    public function setLinkForStringSetsLink(): void
     {
         $this->subject->setLink('Conceived at T3CON10');
 
@@ -137,7 +137,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getImageReturnsInitialValueForFileReference()
+    public function getImageReturnsInitialValueForFileReference(): void
     {
         self::assertEquals(
             null,
@@ -149,7 +149,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setImageForFileReferenceSetsImage()
+    public function setImageForFileReferenceSetsImage(): void
     {
         $fileReferenceFixture = new FileReference();
         $this->subject->setImage($fileReferenceFixture);
@@ -165,7 +165,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getCettcontentReturnsInitialValueForString()
+    public function getCettcontentReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -177,7 +177,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setCettcontentForStringSetsCettcontent()
+    public function setCettcontentForStringSetsCettcontent(): void
     {
         $this->subject->setCettcontent('Conceived at T3CON10');
 
@@ -192,7 +192,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatawidthReturnsInitialValueForString()
+    public function getDatawidthReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -204,7 +204,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatawidthForStringSetsDatawidth()
+    public function setDatawidthForStringSetsDatawidth(): void
     {
         $this->subject->setDatawidth('Conceived at T3CON10');
 
@@ -219,7 +219,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDataheightReturnsInitialValueForString()
+    public function getDataheightReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -231,7 +231,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDataheightForStringSetsDataheight()
+    public function setDataheightForStringSetsDataheight(): void
     {
         $this->subject->setDataheight('Conceived at T3CON10');
 
@@ -246,7 +246,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatadepthReturnsInitialValueForString()
+    public function getDatadepthReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -258,7 +258,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatadepthForStringSetsDatadepth()
+    public function setDatadepthForStringSetsDatadepth(): void
     {
         $this->subject->setDatadepth('Conceived at T3CON10');
 
@@ -287,7 +287,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatahorizontalReturnsInitialValueForString()
+    public function getDatahorizontalReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -299,7 +299,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatahorizontalForStringSetsDatahorizontal()
+    public function setDatahorizontalForStringSetsDatahorizontal(): void
     {
         $this->subject->setDatahorizontal('Conceived at T3CON10');
 
@@ -314,7 +314,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDataverticalReturnsInitialValueForString()
+    public function getDataverticalReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -326,7 +326,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDataverticalForStringSetsDatavertical()
+    public function setDataverticalForStringSetsDatavertical(): void
     {
         $this->subject->setDatavertical('Conceived at T3CON10');
 
@@ -355,7 +355,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatashowoffsetReturnsInitialValueForString()
+    public function getDatashowoffsetReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -367,7 +367,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatashowoffsetForStringSetsDatashowoffset()
+    public function setDatashowoffsetForStringSetsDatashowoffset(): void
     {
         $this->subject->setDatashowoffset('Conceived at T3CON10');
 
@@ -382,7 +382,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatashowdurationReturnsInitialValueForString()
+    public function getDatashowdurationReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -394,7 +394,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatashowdurationForStringSetsDatashowduration()
+    public function setDatashowdurationForStringSetsDatashowduration(): void
     {
         $this->subject->setDatashowduration('Conceived at T3CON10');
 
@@ -409,7 +409,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatashowdelayReturnsInitialValueForString()
+    public function getDatashowdelayReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -421,7 +421,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatashowdelayForStringSetsDatashowdelay()
+    public function setDatashowdelayForStringSetsDatashowdelay(): void
     {
         $this->subject->setDatashowdelay('Conceived at T3CON10');
 
@@ -450,7 +450,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatahideoffsetReturnsInitialValueForString()
+    public function getDatahideoffsetReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -462,7 +462,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatahideoffsetForStringSetsDatahideoffset()
+    public function setDatahideoffsetForStringSetsDatahideoffset(): void
     {
         $this->subject->setDatahideoffset('Conceived at T3CON10');
 
@@ -477,7 +477,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatahidedurationReturnsInitialValueForString()
+    public function getDatahidedurationReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -489,7 +489,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatahidedurationForStringSetsDatahideduration()
+    public function setDatahidedurationForStringSetsDatahideduration(): void
     {
         $this->subject->setDatahideduration('Conceived at T3CON10');
 
@@ -504,7 +504,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatahidedelayReturnsInitialValueForString()
+    public function getDatahidedelayReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -516,7 +516,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatahidedelayForStringSetsDatahidedelay()
+    public function setDatahidedelayForStringSetsDatahidedelay(): void
     {
         $this->subject->setDatahidedelay('Conceived at T3CON10');
 
@@ -531,7 +531,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatastaydurationReturnsInitialValueForString()
+    public function getDatastaydurationReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -543,7 +543,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatastaydurationForStringSetsDatastayduration()
+    public function setDatastaydurationForStringSetsDatastayduration(): void
     {
         $this->subject->setDatastayduration('Conceived at T3CON10');
 
@@ -558,7 +558,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function getCssclassReturnsInitialValueForCssclass()
+    public function getCssclassReturnsInitialValueForCssclass(): void
     {
         self::assertEquals(
             null,
@@ -570,7 +570,7 @@ class PartProTest extends UnitTestCase
     /**
      * @test
      */
-    public function setCssclassForCssclassSetsCssclass()
+    public function setCssclassForCssclassSetsCssclass(): void
     {
         $cssclassFixture = new Cssclass();
         $this->subject->setCssclass($cssclassFixture);

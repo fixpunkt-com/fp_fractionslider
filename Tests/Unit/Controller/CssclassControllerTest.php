@@ -33,7 +33,7 @@ class CssclassControllerTest extends UnitTestCase
     /**
      * @test
      */
-    public function listActionFetchesAllCssclassesFromRepositoryAndAssignsThemToView()
+    public function listActionFetchesAllCssclassesFromRepositoryAndAssignsThemToView(): void
     {
 
         $allCssclasses = $this->getMockBuilder(ObjectStorage::class)

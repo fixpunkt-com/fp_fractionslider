@@ -33,7 +33,7 @@ class PartControllerTest extends UnitTestCase
     /**
      * @test
      */
-    public function listActionFetchesAllPartsFromRepositoryAndAssignsThemToView()
+    public function listActionFetchesAllPartsFromRepositoryAndAssignsThemToView(): void
     {
 
         $allParts = $this->getMockBuilder(ObjectStorage::class)

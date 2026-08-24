@@ -30,7 +30,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function getTitleReturnsInitialValueForString()
+    public function getTitleReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -42,7 +42,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function setTitleForStringSetsTitle()
+    public function setTitleForStringSetsTitle(): void
     {
         $this->subject->setTitle('Conceived at T3CON10');
 
@@ -57,7 +57,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function getSubtitleReturnsInitialValueForString()
+    public function getSubtitleReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -69,7 +69,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function setSubtitleForStringSetsSubtitle()
+    public function setSubtitleForStringSetsSubtitle(): void
     {
         $this->subject->setSubtitle('Conceived at T3CON10');
 
@@ -84,7 +84,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function getBackgroundReturnsInitialValueForFileReference()
+    public function getBackgroundReturnsInitialValueForFileReference(): void
     {
         self::assertEquals(
             null,
@@ -96,7 +96,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function setBackgroundForFileReferenceSetsBackground()
+    public function setBackgroundForFileReferenceSetsBackground(): void
     {
         $fileReferenceFixture = new FileReference();
         $this->subject->setBackground($fileReferenceFixture);
@@ -112,7 +112,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function getColorReturnsInitialValueForString()
+    public function getColorReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -124,7 +124,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function setColorForStringSetsColor()
+    public function setColorForStringSetsColor(): void
     {
         $this->subject->setColor('Conceived at T3CON10');
 
@@ -153,7 +153,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function getElementsReturnsInitialValueForPart()
+    public function getElementsReturnsInitialValueForPart(): void
     {
         $newObjectStorage = new ObjectStorage();
         self::assertEquals(
@@ -166,7 +166,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function setElementsForObjectStorageContainingPartSetsElements()
+    public function setElementsForObjectStorageContainingPartSetsElements(): void
     {
         $element = new Part();
         $objectStorageHoldingExactlyOneElements = new ObjectStorage();
@@ -184,7 +184,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function addElementToObjectStorageHoldingElements()
+    public function addElementToObjectStorageHoldingElements(): void
     {
         $element = new Part();
         $elementsObjectStorageMock = $this->getMockBuilder(ObjectStorage::class)
@@ -201,7 +201,7 @@ class SlideTest extends UnitTestCase
     /**
      * @test
      */
-    public function removeElementFromObjectStorageHoldingElements()
+    public function removeElementFromObjectStorageHoldingElements(): void
     {
         $element = new Part();
         $elementsObjectStorageMock = $this->getMockBuilder(ObjectStorage::class)

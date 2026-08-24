@@ -33,7 +33,7 @@ class ProEffectControllerTest extends UnitTestCase
     /**
      * @test
      */
-    public function listActionFetchesAllProEffectsFromRepositoryAndAssignsThemToView()
+    public function listActionFetchesAllProEffectsFromRepositoryAndAssignsThemToView(): void
     {
 
         $allProEffects = $this->getMockBuilder(ObjectStorage::class)

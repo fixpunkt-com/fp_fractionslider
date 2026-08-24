@@ -33,7 +33,7 @@ class RevEffectControllerTest extends UnitTestCase
     /**
      * @test
      */
-    public function listActionFetchesAllRevEffectsFromRepositoryAndAssignsThemToView()
+    public function listActionFetchesAllRevEffectsFromRepositoryAndAssignsThemToView(): void
     {
 
         $allRevEffects = $this->getMockBuilder(ObjectStorage::class)

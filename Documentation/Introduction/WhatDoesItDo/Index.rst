@@ -10,3 +10,5 @@ Note: you need to download one of this jQuery plugins in order to use this exten
 You will find an installation guide in each HTML-template in typo3conf/ext/fp_fractionslider/Resources/Private/Templates/Slide/
 My recommendation is to use the plugin "Professional jQuery Content Slider Plugin - Slider Pro".
 The extension offers a list- and single-view-page too.
+
+It´s an old extension and it is not recommended to use it in new websites.

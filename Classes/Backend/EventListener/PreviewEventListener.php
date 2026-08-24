@@ -89,69 +89,73 @@ final class PreviewEventListener
             return;
         }
 
-        if ($event->getRecord()['CType'] === 'list' && in_array($event->getRecord()['list_type'], $this->pis)) {
-            $pi = substr((string) $event->getRecord()['list_type'], strpos((string) $event->getRecord()['list_type'], '_') + 1);
+        if (in_array($event->getRecordType(), $this->pis)) {
+            $this->tableData = [];
+            $pi = substr((string) $event->getRecordType(), strpos((string) $event->getRecordType(), '_')+1);
             $header = '<strong>' . htmlspecialchars((string) $this->getLanguageService()->sL(self::LLPATH . 'tx_fp_fractionslider_domain_model_' . $pi)) . '</strong>';
-            $this->flexformData = GeneralUtility::xml2array($event->getRecord()['pi_flexform']);
-
-            $this->getStartingPoint($event->getRecord()['pages']);
-
-            $pageIds = GeneralUtility::intExplode(',', $event->getRecord()['pages'], true);
-            $sliders = [];
-
-            $i = 0;
-            foreach ($pageIds as $pid) {
-                $queryBuilder = GeneralUtility::makeInstance(ConnectionPool::class)->getQueryBuilderForTable('tx_fpfractionslider_domain_model_slide');
-                $sliderRecords = $queryBuilder->select('title')
-                    ->from('tx_fpfractionslider_domain_model_slide')
-                    ->where(
-                        $queryBuilder->expr()->eq(
-                            'pid',
-                            $queryBuilder->createNamedParameter($pid, \TYPO3\CMS\Core\Database\Connection::PARAM_INT)
-                        )
-                    )
-                    ->setMaxResults(self::SETTINGS_IN_PREVIEW)
-                    ->executeQuery()->fetchAllAssociative();
-                if ($sliderRecords !== false) {
-                    foreach ($sliderRecords as $row) {
-                        $i++;
-                        $sliders[] = implode(",", $row); //['title'];
-                        if ($i >= self::SETTINGS_IN_PREVIEW) {
-                            break;
-                        }
-                    }
-                }
-                if ($i >= self::SETTINGS_IN_PREVIEW) {
-                    break;
-                }
+            $record = $event->getRecord()->getRawRecord()->toArray();
+            if (isset($record['pi_flexform'])) {
+                $this->flexformData = GeneralUtility::xml2array($record['pi_flexform']);
+                $this->getStartingPoint($record['pages']);
             }
-
-            if ($i > 0) {
-                $this->tableData[] = [
-                    'Slides:',
-                    implode('; ', $sliders)
-                ];
-            }
-
             if (is_array($this->flexformData)) {
-                foreach ($this->recordMapping as $fieldName => $fieldConfiguration) {
-                    $value = $this->getFieldFromFlexform('settings.override.' . $fieldName);
-                    if (isset($value) && (!$fieldConfiguration['table'] || $value)) {
-                        if ($fieldConfiguration['table']) {
-                            $content = $this->getRecordData($value, $fieldConfiguration['table']);
-                        } elseif ($fieldName == 'sortOrder') {
-                            $content = $this->getLanguageService()->sL(self::LLPATH . $fieldName . '.' . $value);
-                        } else {
-                            $content = $value;
+                $pageIds = GeneralUtility::intExplode(',', $record['pages'], true);
+                $sliders = [];
+
+                $i = 0;
+                foreach ($pageIds as $pid) {
+                    $queryBuilder = GeneralUtility::makeInstance(ConnectionPool::class)->getQueryBuilderForTable('tx_fpfractionslider_domain_model_slide');
+                    $sliderRecords = $queryBuilder->select('title')
+                        ->from('tx_fpfractionslider_domain_model_slide')
+                        ->where(
+                            $queryBuilder->expr()->eq(
+                                'pid',
+                                $queryBuilder->createNamedParameter($pid, \TYPO3\CMS\Core\Database\Connection::PARAM_INT)
+                            )
+                        )
+                        ->setMaxResults(self::SETTINGS_IN_PREVIEW)
+                        ->executeQuery()->fetchAllAssociative();
+                    if ($sliderRecords !== false) {
+                        foreach ($sliderRecords as $row) {
+                            $i++;
+                            $sliders[] = implode(",", $row); //['title'];
+                            if ($i >= self::SETTINGS_IN_PREVIEW) {
+                                break;
+                            }
                         }
-                        $this->tableData[] = [
-                            $this->getLanguageService()->sL(self::LLPATH . $fieldName),
-                            $content
-                        ];
+                    }
+                    if ($i >= self::SETTINGS_IN_PREVIEW) {
+                        break;
+                    }
+                }
+
+                if ($i > 0) {
+                    $this->tableData[] = [
+                        'Slides:',
+                        implode('; ', $sliders)
+                    ];
+                }
+
+                if (is_array($this->flexformData)) {
+                    foreach ($this->recordMapping as $fieldName => $fieldConfiguration) {
+                        $value = $this->getFieldFromFlexform('settings.override.' . $fieldName);
+                        if (isset($value) && (!$fieldConfiguration['table'] || $value)) {
+                            if ($fieldConfiguration['table']) {
+                                $content = $this->getRecordData($value, $fieldConfiguration['table']);
+                            } elseif ($fieldName == 'sortOrder') {
+                                $content = $this->getLanguageService()->sL(self::LLPATH . $fieldName . '.' . $value);
+                            } else {
+                                $content = $value;
+                            }
+                            $this->tableData[] = [
+                                $this->getLanguageService()->sL(self::LLPATH . $fieldName),
+                                $content
+                            ];
+                        }
                     }
                 }
             }
-            $event->setPreviewContent($this->renderSettingsAsTable($header, $event->getRecord()['uid']));
+            $event->setPreviewContent($this->renderSettingsAsTable($header, $record['uid']));
         }
     }
 
@@ -169,7 +173,7 @@ final class PreviewEventListener
 
         if (is_array($record)) {
             $data = '<span data-toggle="tooltip" data-placement="top" data-title="id=' . $record['uid'] . '">'
-                . $this->iconFactory->getIconForRecord($table, $record, Icon::SIZE_SMALL)->render()
+                . $this->iconFactory->getIconForRecord($table, $record, \TYPO3\CMS\Core\Imaging\IconSize::SMALL)->render()
                 . '</span> &nbsp;';
             $content = BackendUtilityCore::wrapClickMenuOnIcon($data, $table, $record['uid'], true, $record);
             $content .= htmlspecialchars(BackendUtilityCore::getRecordTitle($table, $record));
@@ -188,7 +192,7 @@ final class PreviewEventListener
      * @param string $pids
      * @return void
      */
-    public function getStartingPoint($pids)
+    public function getStartingPoint($pids): void
     {
         if (!empty($pids)) {
             $pageIds = GeneralUtility::intExplode(',', $pids, true);

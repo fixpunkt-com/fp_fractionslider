@@ -144,7 +144,7 @@ class Part extends AbstractEntity
      * @param string $title
      * @return void
      */
-    public function setTitle($title)
+    public function setTitle($title): void
     {
         $this->title = $title;
     }
@@ -165,7 +165,7 @@ class Part extends AbstractEntity
      * @param string $subtitle
      * @return void
      */
-    public function setSubtitle($subtitle)
+    public function setSubtitle($subtitle): void
     {
         $this->subtitle = $subtitle;
     }
@@ -186,7 +186,7 @@ class Part extends AbstractEntity
      * @param string $linktitle
      * @return void
      */
-    public function setLinktitle($linktitle)
+    public function setLinktitle($linktitle): void
     {
         $this->linktitle = $linktitle;
     }
@@ -207,7 +207,7 @@ class Part extends AbstractEntity
      * @param string $link
      * @return void
      */
-    public function setLink($link)
+    public function setLink($link): void
     {
         $this->link = $link;
     }
@@ -227,7 +227,7 @@ class Part extends AbstractEntity
      *
      * @return void
      */
-    public function setImage(FileReference $image)
+    public function setImage(FileReference $image): void
     {
         $this->image = $image;
     }
@@ -248,7 +248,7 @@ class Part extends AbstractEntity
      * @param integer $cettcontent
      * @return void
      */
-    public function setCettcontent($cettcontent)
+    public function setCettcontent($cettcontent): void
     {
         $this->cettcontent = $cettcontent;
     }
@@ -269,7 +269,7 @@ class Part extends AbstractEntity
      * @param string $cssstyles
      * @return void
      */
-    public function setCssstyles($cssstyles)
+    public function setCssstyles($cssstyles): void
     {
         $this->cssstyles = $cssstyles;
     }
@@ -289,7 +289,7 @@ class Part extends AbstractEntity
      *
      * @return void
      */
-    public function setCssclass(Cssclass $cssclass)
+    public function setCssclass(Cssclass $cssclass): void
     {
         $this->cssclass = $cssclass;
     }
@@ -299,7 +299,7 @@ class Part extends AbstractEntity
      *
      * @return void
      */
-    public function addFraction(FracEffect $fraction)
+    public function addFraction(FracEffect $fraction): void
     {
         $this->fraction->attach($fraction);
     }
@@ -310,7 +310,7 @@ class Part extends AbstractEntity
      * @param FracEffect $fractionToRemove The FracEffect to be removed
      * @return void
      */
-    public function removeFraction(FracEffect $fractionToRemove)
+    public function removeFraction(FracEffect $fractionToRemove): void
     {
         $this->fraction->detach($fractionToRemove);
     }
@@ -331,7 +331,7 @@ class Part extends AbstractEntity
      * @param ObjectStorage<FracEffect> $fraction
      * @return void
      */
-    public function setFraction(ObjectStorage $fraction)
+    public function setFraction(ObjectStorage $fraction): void
     {
         $this->fraction = $fraction;
     }
@@ -341,7 +341,7 @@ class Part extends AbstractEntity
      *
      * @return void
      */
-    public function addPro(ProEffect $pro)
+    public function addPro(ProEffect $pro): void
     {
         $this->pro->attach($pro);
     }
@@ -352,7 +352,7 @@ class Part extends AbstractEntity
      * @param ProEffect $proToRemove The ProEffect to be removed
      * @return void
      */
-    public function removePro(ProEffect $proToRemove)
+    public function removePro(ProEffect $proToRemove): void
     {
         $this->pro->detach($proToRemove);
     }
@@ -373,7 +373,7 @@ class Part extends AbstractEntity
      * @param ObjectStorage<ProEffect> $pro
      * @return void
      */
-    public function setPro(ObjectStorage $pro)
+    public function setPro(ObjectStorage $pro): void
     {
         $this->pro = $pro;
     }
@@ -383,7 +383,7 @@ class Part extends AbstractEntity
      *
      * @return void
      */
-    public function addRevolution(RevEffect $revolution)
+    public function addRevolution(RevEffect $revolution): void
     {
         $this->revolution->attach($revolution);
     }
@@ -394,7 +394,7 @@ class Part extends AbstractEntity
      * @param RevEffect $revolutionToRemove The RevEffect to be removed
      * @return void
      */
-    public function removeRevolution(RevEffect $revolutionToRemove)
+    public function removeRevolution(RevEffect $revolutionToRemove): void
     {
         $this->revolution->detach($revolutionToRemove);
     }
@@ -415,7 +415,7 @@ class Part extends AbstractEntity
      * @param ObjectStorage<RevEffect> $revolution
      * @return void
      */
-    public function setRevolution(ObjectStorage $revolution)
+    public function setRevolution(ObjectStorage $revolution): void
     {
         $this->revolution = $revolution;
     }

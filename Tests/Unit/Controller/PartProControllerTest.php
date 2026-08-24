@@ -34,7 +34,7 @@ class PartProControllerTest extends UnitTestCase
     /**
      * @test
      */
-    public function listActionFetchesAllPartProsFromRepositoryAndAssignsThemToView()
+    public function listActionFetchesAllPartProsFromRepositoryAndAssignsThemToView(): void
     {
 
         $allPartPros = $this->getMockBuilder(ObjectStorage::class)
@@ -58,7 +58,7 @@ class PartProControllerTest extends UnitTestCase
     /**
      * @test
      */
-    public function showActionAssignsTheGivenPartProToView()
+    public function showActionAssignsTheGivenPartProToView(): void
     {
         $partPro = new PartPro();
 

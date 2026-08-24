@@ -32,7 +32,7 @@ class SlideControllerTest extends UnitTestCase
     /**
      * @test
      */
-    public function showActionAssignsTheGivenSlideToView()
+    public function showActionAssignsTheGivenSlideToView(): void
     {
         $slide = new Slide();
 

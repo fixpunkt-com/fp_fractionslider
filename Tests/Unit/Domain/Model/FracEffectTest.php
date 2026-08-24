@@ -27,7 +27,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatapositionReturnsInitialValueForString()
+    public function getDatapositionReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -39,7 +39,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatapositionForStringSetsDataposition()
+    public function setDatapositionForStringSetsDataposition(): void
     {
         $this->subject->setDataposition('Conceived at T3CON10');
 
@@ -82,7 +82,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDataeaseinReturnsInitialValueForString()
+    public function getDataeaseinReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -94,7 +94,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDataeaseinForStringSetsDataeasein()
+    public function setDataeaseinForStringSetsDataeasein(): void
     {
         $this->subject->setDataeasein('Conceived at T3CON10');
 
@@ -109,7 +109,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDataeaseoutReturnsInitialValueForString()
+    public function getDataeaseoutReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -121,7 +121,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDataeaseoutForStringSetsDataeaseout()
+    public function setDataeaseoutForStringSetsDataeaseout(): void
     {
         $this->subject->setDataeaseout('Conceived at T3CON10');
 
@@ -136,7 +136,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatadelayReturnsInitialValueForString()
+    public function getDatadelayReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -148,7 +148,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatadelayForStringSetsDatadelay()
+    public function setDatadelayForStringSetsDatadelay(): void
     {
         $this->subject->setDatadelay('Conceived at T3CON10');
 
@@ -163,7 +163,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatatimeReturnsInitialValueForString()
+    public function getDatatimeReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -175,7 +175,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatatimeForStringSetsDatatime()
+    public function setDatatimeForStringSetsDatatime(): void
     {
         $this->subject->setDatatime('Conceived at T3CON10');
 
@@ -190,7 +190,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function getDatastepReturnsInitialValueForString()
+    public function getDatastepReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -202,7 +202,7 @@ class FracEffectTest extends UnitTestCase
     /**
      * @test
      */
-    public function setDatastepForStringSetsDatastep()
+    public function setDatastepForStringSetsDatastep(): void
     {
         $this->subject->setDatastep('Conceived at T3CON10');
 

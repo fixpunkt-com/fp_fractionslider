@@ -104,7 +104,7 @@ class Slide extends AbstractEntity
      * @param string $title
      * @return void
      */
-    public function setTitle($title)
+    public function setTitle($title): void
     {
         $this->title = $title;
     }
@@ -125,7 +125,7 @@ class Slide extends AbstractEntity
      * @param string $subtitle
      * @return void
      */
-    public function setSubtitle($subtitle)
+    public function setSubtitle($subtitle): void
     {
         $this->subtitle = $subtitle;
     }
@@ -145,7 +145,7 @@ class Slide extends AbstractEntity
      *
      * @return void
      */
-    public function setBackground(FileReference $background)
+    public function setBackground(FileReference $background): void
     {
         $this->background = $background;
     }
@@ -166,7 +166,7 @@ class Slide extends AbstractEntity
      * @param string $color
      * @return void
      */
-    public function setColor($color)
+    public function setColor($color): void
     {
         $this->color = $color;
     }
@@ -245,7 +245,7 @@ class Slide extends AbstractEntity
      * @param int $datain
      * @return void
      */
-    public function setDatain($datain)
+    public function setDatain($datain): void
     {
         $this->datain = $datain;
     }
@@ -255,7 +255,7 @@ class Slide extends AbstractEntity
      *
      * @return void
      */
-    public function addElement(Part $element)
+    public function addElement(Part $element): void
     {
         $this->elements->attach($element);
     }
@@ -266,7 +266,7 @@ class Slide extends AbstractEntity
      * @param Part $elementToRemove The Part to be removed
      * @return void
      */
-    public function removeElement(Part $elementToRemove)
+    public function removeElement(Part $elementToRemove): void
     {
         $this->elements->detach($elementToRemove);
     }
@@ -287,7 +287,7 @@ class Slide extends AbstractEntity
      * @param ObjectStorage<Part> $elements
      * @return void
      */
-    public function setElements(ObjectStorage $elements)
+    public function setElements(ObjectStorage $elements): void
     {
         $this->elements = $elements;
     }

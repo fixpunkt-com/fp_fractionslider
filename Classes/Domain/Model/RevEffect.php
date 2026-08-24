@@ -103,7 +103,7 @@ class RevEffect extends AbstractEntity
      * @param string $datax
      * @return void
      */
-    public function setDatax($datax)
+    public function setDatax($datax): void
     {
         $this->datax = $datax;
     }
@@ -124,7 +124,7 @@ class RevEffect extends AbstractEntity
      * @param string $datay
      * @return void
      */
-    public function setDatay($datay)
+    public function setDatay($datay): void
     {
         $this->datay = $datay;
     }
@@ -145,7 +145,7 @@ class RevEffect extends AbstractEntity
      * @param string $datastart
      * @return void
      */
-    public function setDatastart($datastart)
+    public function setDatastart($datastart): void
     {
         $this->datastart = $datastart;
     }
@@ -166,7 +166,7 @@ class RevEffect extends AbstractEntity
      * @param string $datawidth
      * @return void
      */
-    public function setDatawidth($datawidth)
+    public function setDatawidth($datawidth): void
     {
         $this->datawidth = $datawidth;
     }
@@ -187,7 +187,7 @@ class RevEffect extends AbstractEntity
      * @param string $dataheight
      * @return void
      */
-    public function setDataheight($dataheight)
+    public function setDataheight($dataheight): void
     {
         $this->dataheight = $dataheight;
     }
@@ -208,7 +208,7 @@ class RevEffect extends AbstractEntity
      * @param string $datahoffset
      * @return void
      */
-    public function setDatahoffset($datahoffset)
+    public function setDatahoffset($datahoffset): void
     {
         $this->datahoffset = $datahoffset;
     }
@@ -229,7 +229,7 @@ class RevEffect extends AbstractEntity
      * @param string $datavoffset
      * @return void
      */
-    public function setDatavoffset($datavoffset)
+    public function setDatavoffset($datavoffset): void
     {
         $this->datavoffset = $datavoffset;
     }
@@ -267,7 +267,7 @@ class RevEffect extends AbstractEntity
      * @param string $datawhitespace
      * @return void
      */
-    public function setDatawhitespace($datawhitespace)
+    public function setDatawhitespace($datawhitespace): void
     {
         $this->datawhitespace = $datawhitespace;
     }
@@ -304,7 +304,7 @@ class RevEffect extends AbstractEntity
      * @param int $dataresponsiveoffset
      * @return void
      */
-    public function setDataresponsiveoffset($dataresponsiveoffset)
+    public function setDataresponsiveoffset($dataresponsiveoffset): void
     {
         $this->dataresponsiveoffset = $dataresponsiveoffset;
     }
@@ -341,7 +341,7 @@ class RevEffect extends AbstractEntity
      * @param int $databasealign
      * @return void
      */
-    public function setDatabasealign($databasealign)
+    public function setDatabasealign($databasealign): void
     {
         $this->databasealign = $databasealign;
     }

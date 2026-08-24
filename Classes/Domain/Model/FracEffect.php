@@ -96,7 +96,7 @@ class FracEffect extends AbstractEntity
      * @param string $dataposition
      * @return void
      */
-    public function setDataposition($dataposition)
+    public function setDataposition($dataposition): void
     {
         $this->dataposition = $dataposition;
     }
@@ -141,7 +141,7 @@ class FracEffect extends AbstractEntity
      * @param int $datain
      * @return void
      */
-    public function setDatain($datain)
+    public function setDatain($datain): void
     {
         $this->datain = $datain;
     }
@@ -186,7 +186,7 @@ class FracEffect extends AbstractEntity
      * @param int $dataout
      * @return void
      */
-    public function setDataout($dataout)
+    public function setDataout($dataout): void
     {
         $this->dataout = $dataout;
     }
@@ -207,7 +207,7 @@ class FracEffect extends AbstractEntity
      * @param string $dataeasein
      * @return void
      */
-    public function setDataeasein($dataeasein)
+    public function setDataeasein($dataeasein): void
     {
         $this->dataeasein = $dataeasein;
     }
@@ -228,7 +228,7 @@ class FracEffect extends AbstractEntity
      * @param string $dataeaseout
      * @return void
      */
-    public function setDataeaseout($dataeaseout)
+    public function setDataeaseout($dataeaseout): void
     {
         $this->dataeaseout = $dataeaseout;
     }
@@ -249,7 +249,7 @@ class FracEffect extends AbstractEntity
      * @param string $datadelay
      * @return void
      */
-    public function setDatadelay($datadelay)
+    public function setDatadelay($datadelay): void
     {
         $this->datadelay = $datadelay;
     }
@@ -270,7 +270,7 @@ class FracEffect extends AbstractEntity
      * @param string $datatime
      * @return void
      */
-    public function setDatatime($datatime)
+    public function setDatatime($datatime): void
     {
         $this->datatime = $datatime;
     }
@@ -291,7 +291,7 @@ class FracEffect extends AbstractEntity
      * @param string $datastep
      * @return void
      */
-    public function setDatastep($datastep)
+    public function setDatastep($datastep): void
     {
         $this->datastep = $datastep;
     }
@@ -312,7 +312,7 @@ class FracEffect extends AbstractEntity
      * @param int $dataspecial
      * @return void
      */
-    public function setDataspecial($dataspecial)
+    public function setDataspecial($dataspecial): void
     {
         $this->dataspecial = $dataspecial;
     }

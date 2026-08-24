@@ -30,10 +30,7 @@ class SlideController extends ActionController
      */
     protected $slideRepository = null;
 
-    /**
-     * Injects the Repository
-     */
-    public function injectSlideRepository(SlideRepository $slideRepository)
+    public function __construct(\Fixpunkt\FpFractionslider\Domain\Repository\SlideRepository $slideRepository)
     {
         $this->slideRepository = $slideRepository;
     }

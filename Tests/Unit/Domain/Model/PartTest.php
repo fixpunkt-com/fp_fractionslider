@@ -33,7 +33,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getTitleReturnsInitialValueForString()
+    public function getTitleReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -45,7 +45,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setTitleForStringSetsTitle()
+    public function setTitleForStringSetsTitle(): void
     {
         $this->subject->setTitle('Conceived at T3CON10');
 
@@ -60,7 +60,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getSubtitleReturnsInitialValueForString()
+    public function getSubtitleReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -72,7 +72,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setSubtitleForStringSetsSubtitle()
+    public function setSubtitleForStringSetsSubtitle(): void
     {
         $this->subject->setSubtitle('Conceived at T3CON10');
 
@@ -87,7 +87,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getLinktitleReturnsInitialValueForString()
+    public function getLinktitleReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -99,7 +99,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setLinktitleForStringSetsLinktitle()
+    public function setLinktitleForStringSetsLinktitle(): void
     {
         $this->subject->setLinktitle('Conceived at T3CON10');
 
@@ -114,7 +114,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getLinkReturnsInitialValueForString()
+    public function getLinkReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -126,7 +126,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setLinkForStringSetsLink()
+    public function setLinkForStringSetsLink(): void
     {
         $this->subject->setLink('Conceived at T3CON10');
 
@@ -141,7 +141,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getImageReturnsInitialValueForFileReference()
+    public function getImageReturnsInitialValueForFileReference(): void
     {
         self::assertEquals(
             null,
@@ -153,7 +153,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setImageForFileReferenceSetsImage()
+    public function setImageForFileReferenceSetsImage(): void
     {
         $fileReferenceFixture = new FileReference();
         $this->subject->setImage($fileReferenceFixture);
@@ -169,7 +169,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getCettcontentReturnsInitialValueForString()
+    public function getCettcontentReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -181,7 +181,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setCettcontentForStringSetsCettcontent()
+    public function setCettcontentForStringSetsCettcontent(): void
     {
         $this->subject->setCettcontent('Conceived at T3CON10');
 
@@ -196,7 +196,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getCssstylesReturnsInitialValueForString()
+    public function getCssstylesReturnsInitialValueForString(): void
     {
         self::assertSame(
             '',
@@ -208,7 +208,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setCssstylesForStringSetsCssstyles()
+    public function setCssstylesForStringSetsCssstyles(): void
     {
         $this->subject->setCssstyles('Conceived at T3CON10');
 
@@ -223,7 +223,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getCssclassReturnsInitialValueForCssclass()
+    public function getCssclassReturnsInitialValueForCssclass(): void
     {
         self::assertEquals(
             null,
@@ -235,7 +235,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setCssclassForCssclassSetsCssclass()
+    public function setCssclassForCssclassSetsCssclass(): void
     {
         $cssclassFixture = new Cssclass();
         $this->subject->setCssclass($cssclassFixture);
@@ -251,7 +251,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getFractionReturnsInitialValueForFracEffect()
+    public function getFractionReturnsInitialValueForFracEffect(): void
     {
         $newObjectStorage = new ObjectStorage();
         self::assertEquals(
@@ -264,7 +264,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setFractionForObjectStorageContainingFracEffectSetsFraction()
+    public function setFractionForObjectStorageContainingFracEffectSetsFraction(): void
     {
         $fraction = new FracEffect();
         $objectStorageHoldingExactlyOneFraction = new ObjectStorage();
@@ -282,7 +282,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function addFractionToObjectStorageHoldingFraction()
+    public function addFractionToObjectStorageHoldingFraction(): void
     {
         $fraction = new FracEffect();
         $fractionObjectStorageMock = $this->getMockBuilder(ObjectStorage::class)
@@ -299,7 +299,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function removeFractionFromObjectStorageHoldingFraction()
+    public function removeFractionFromObjectStorageHoldingFraction(): void
     {
         $fraction = new FracEffect();
         $fractionObjectStorageMock = $this->getMockBuilder(ObjectStorage::class)
@@ -317,7 +317,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getProReturnsInitialValueForProEffect()
+    public function getProReturnsInitialValueForProEffect(): void
     {
         $newObjectStorage = new ObjectStorage();
         self::assertEquals(
@@ -330,7 +330,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setProForObjectStorageContainingProEffectSetsPro()
+    public function setProForObjectStorageContainingProEffectSetsPro(): void
     {
         $pro = new ProEffect();
         $objectStorageHoldingExactlyOnePro = new ObjectStorage();
@@ -348,7 +348,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function addProToObjectStorageHoldingPro()
+    public function addProToObjectStorageHoldingPro(): void
     {
         $pro = new ProEffect();
         $proObjectStorageMock = $this->getMockBuilder(ObjectStorage::class)
@@ -365,7 +365,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function removeProFromObjectStorageHoldingPro()
+    public function removeProFromObjectStorageHoldingPro(): void
     {
         $pro = new ProEffect();
         $proObjectStorageMock = $this->getMockBuilder(ObjectStorage::class)
@@ -383,7 +383,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function getRevolutionReturnsInitialValueForRevEffect()
+    public function getRevolutionReturnsInitialValueForRevEffect(): void
     {
         $newObjectStorage = new ObjectStorage();
         self::assertEquals(
@@ -396,7 +396,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function setRevolutionForObjectStorageContainingRevEffectSetsRevolution()
+    public function setRevolutionForObjectStorageContainingRevEffectSetsRevolution(): void
     {
         $revolution = new RevEffect();
         $objectStorageHoldingExactlyOneRevolution = new ObjectStorage();
@@ -414,7 +414,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function addRevolutionToObjectStorageHoldingRevolution()
+    public function addRevolutionToObjectStorageHoldingRevolution(): void
     {
         $revolution = new RevEffect();
         $revolutionObjectStorageMock = $this->getMockBuilder(ObjectStorage::class)
@@ -431,7 +431,7 @@ class PartTest extends UnitTestCase
     /**
      * @test
      */
-    public function removeRevolutionFromObjectStorageHoldingRevolution()
+    public function removeRevolutionFromObjectStorageHoldingRevolution(): void
     {
         $revolution = new RevEffect();
         $revolutionObjectStorageMock = $this->getMockBuilder(ObjectStorage::class)

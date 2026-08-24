@@ -14,38 +14,37 @@ call_user_func(
             'FpFractionslider',
             'Fractionslider',
             [   SlideController::class => 'fractionslider'     ],
-            [   SlideController::class => ''    ]
+            [   SlideController::class => ''    ],
+            \TYPO3\CMS\Extbase\Utility\ExtensionUtility::PLUGIN_TYPE_CONTENT_ELEMENT
         );
         ExtensionUtility::configurePlugin(
             'FpFractionslider',
             'Sliderpro',
             [   SlideController::class => 'sliderpro'     ],
-            [   SlideController::class => ''    ]
+            [   SlideController::class => ''    ],
+            \TYPO3\CMS\Extbase\Utility\ExtensionUtility::PLUGIN_TYPE_CONTENT_ELEMENT
         );
         ExtensionUtility::configurePlugin(
             'FpFractionslider',
             'Sliderrevolution',
             [   SlideController::class => 'sliderrevolution'     ],
-            [   SlideController::class => ''    ]
+            [   SlideController::class => ''    ],
+            \TYPO3\CMS\Extbase\Utility\ExtensionUtility::PLUGIN_TYPE_CONTENT_ELEMENT
         );
         ExtensionUtility::configurePlugin(
             'FpFractionslider',
             'List',
             [   SlideController::class => 'list'     ],
-            [   SlideController::class => ''    ]
+            [   SlideController::class => ''    ],
+            \TYPO3\CMS\Extbase\Utility\ExtensionUtility::PLUGIN_TYPE_CONTENT_ELEMENT
         );
         ExtensionUtility::configurePlugin(
             'FpFractionslider',
             'Show',
             [   SlideController::class => 'show'     ],
-            [   SlideController::class => ''    ]
+            [   SlideController::class => ''    ],
+            \TYPO3\CMS\Extbase\Utility\ExtensionUtility::PLUGIN_TYPE_CONTENT_ELEMENT
         );
-
-        // wizards
-        if ((new Typo3Version())->getMajorVersion() < 13) {
-            // @extensionScannerIgnoreLine
-            \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addPageTSConfig('<INCLUDE_TYPOSCRIPT: source="FILE:EXT:fp_fractionslider/Configuration/TSconfig/ContentElementWizard.tsconfig">');
-        }
     }
 );
 
