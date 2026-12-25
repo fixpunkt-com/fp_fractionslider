@@ -1,4 +1,4 @@
-# fp_fractionslider v.3.0.2
+# fp_fractionslider v.3.0.3
 
 Professional Slider-PlugIn for TYPO3
 
@@ -32,3 +32,6 @@ v. 2.2.3
 v. 3.0.0/2
 - Switch to CType.
 - First version for TYPO3 14.
+
+v. 3.0.3
+- Sets added.

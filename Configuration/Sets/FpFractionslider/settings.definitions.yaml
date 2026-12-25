@@ -1,0 +1,21 @@
+settings:
+  plugin.tx_fpfractionslider.view.templateRootPath:
+    label: 'Path to template root (FE)'
+    description: 'Default path'
+    type: string
+    default: 'EXT:fp_fractionslider/Resources/Private/Templates/'
+  plugin.tx_fpfractionslider.view.partialRootPath:
+    label: 'Path to template partials (FE)'
+    description: 'Default path'
+    type: string
+    default: 'EXT:fp_fractionslider/Resources/Private/Partials/'
+  plugin.tx_fpfractionslider.view.layoutRootPath:
+    label: 'Path to template layouts (FE)'
+    description: 'Default path'
+    type: string
+    default: 'EXT:fp_fractionslider/Resources/Private/Layouts/'
+  plugin.tx_fpfractionslider.persistence.storagePid:
+    label: 'Default storage PID'
+    description: 'Default storage PID'
+    type: string
+    default: ''
